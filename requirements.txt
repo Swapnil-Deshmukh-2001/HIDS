@@ -1,0 +1,10 @@
+langchain 
+langchain-huggingface 
+huggingface_hub 
+transformers 
+accelerate 
+bitsandbytes
+tiktoken
+sentence-transformers
+pytz
+langchain_community
